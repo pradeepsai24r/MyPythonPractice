@@ -22,3 +22,7 @@ print("search_obj", search_obj.group())
 print("findall_obj", findall_obj)
 
 
+sub_obj = re.sub(r'\d', "#", in_str)
+
+print(in_str)
+print(sub_obj)
