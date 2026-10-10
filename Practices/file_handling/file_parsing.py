@@ -46,3 +46,18 @@ class Solution:
 
 s = Solution()
 s.parse_file("/Users/nachess/Documents/workspace/PythonPrep/sample_log.txt")
+
+
+l = [1,2,3]
+l[0]=10
+print(l)
+
+
+
+
+
+a = [1,2,3]
+b = a 
+a[1]=22
+print(f"b {b}")
+print(f"a {a}")
